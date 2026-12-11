@@ -25,6 +25,7 @@ This directory is for runnable user-facing examples.
 ## Other Feature Examples
 
 - `pyrepl_example.py`: standalone PyRepl patterns and event streaming.
+- `floo_sandbox_tool_example.py`: run agent code in an isolated remote Floo sandbox instead of locally, exposed as a `@tool` (requires `pip install floo-sandbox` and `FLOO_API_KEY`).
 - `event_stream_chatbot.py`: full event-stream chatbot UI.
 - `custom_tool_event_example.py`: custom tool event emission.
 - `agent_as_tool_example.py`: expose a specialist `@llm_function` as a tool for a supervisor agent.
